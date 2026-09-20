@@ -1,8 +1,12 @@
-- 👋 Hi, I’m @orsikrebsi
-- 👀 In my free time, I enjoy singing, making illustrations, and reading books
-- 🌱 I’m currently learning programming with Python, machine learning and software development fundamentals at the ETH Zurich
-- 📫 How to reach me : find me on linkedin.com/orianekrebs
-- ⚡ Fun fact: I have an extensive expertise in anti-money laundering, and spent more than a decade fighting against it before pivoting to product management and digging into tech stuff :)
+### Hi, I'm Oriane 👋
+
+Product manager in RegTech, fluent in financial crime. Based in Zürich.
+
+- 🧭 10+ years in AML compliance (MLRO, Head of Compliance), then a deliberate move into product. I turn regulatory and business constraints into implementation-ready specs, currently in regulatory reporting.
+- 🎓 Completing the MAS in AI and Digital Technology at ETH Zürich (first cohort): Python, machine learning, software engineering fundamentals. Thesis ahead.
+- 🛠️ The code here is written with AI assistance. I design, direct and review it, and nothing gets merged without my sign-off.
+- 🎨 Off screen: singing, illustration, books.
+- 📫 [LinkedIn](https://www.linkedin.com/in/orianekrebs) · [oriane.ch](https://www.oriane.ch)
 
 <!---
 orsikrebsi/orsikrebsi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
